@@ -1,0 +1,18 @@
+# Default values — override via environment-specific values files (values-dev.yaml, values-prod.yaml)
+
+replicaCount: 1
+
+image:
+  repository: my-service
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  port: 80
+
+ingress:
+  enabled: true
+
+env:
+  APP_MESSAGE: "default-message"
+  DB_URL: "default-db"
